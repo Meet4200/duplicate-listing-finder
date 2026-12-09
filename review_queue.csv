@@ -1,0 +1,7 @@
+id,group_id,reason
+L-087,G-066,category_mismatch; missing_brand_in_title; suspicious_low_price
+L-115,G-081,category_mismatch; suspicious_low_price
+L-171,G-066,category_mismatch; missing_brand_in_title; suspicious_low_price
+L-248,G-131,category_mismatch; suspicious_low_price
+L-257,G-081,category_mismatch; suspicious_low_price
+L-359,G-066,category_mismatch; suspicious_low_price

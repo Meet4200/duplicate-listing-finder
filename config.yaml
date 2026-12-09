@@ -1,0 +1,71 @@
+# Duplicate Listing Finder configuration
+
+thresholds:
+  confident_match: 0.85
+  uncertain_low: 0.65
+  low_confidence_review: 0.70
+  brand_fuzzy_threshold: 85
+  model_fuzzy_threshold: 85
+  price_outlier_ratio: 2.5
+
+weights:
+  title_sim: 0.55
+  attr_agreement: 0.35
+  price_proximity: 0.10
+
+flags:
+  merge_colours: false
+  seed: 42
+
+# Noise phrases stripped before token/model comparison (longest matched first)
+noise_phrases:
+  - "with 1 year warranty"
+  - "original | sealed pack"
+  - "original sealed pack"
+  - "asli product, sealed"
+  - "asli product sealed"
+  - "asli product"
+  - "latest 2026 model"
+  - "bill + warranty"
+  - "bill warranty"
+  - "100% genuine"
+  - "1 year warranty"
+  - "fast delivery"
+  - "sealed pack"
+  - "best price"
+  - "original"
+  - "genuine"
+  - "sealed"
+
+# Canonical colour normalization map
+colour_map:
+  midnight black: black
+  matte black: black
+  jet black: black
+  space black: black
+  graphite: black
+  light blue: sky blue
+  ocean blue: blue
+  navy blue: navy
+  mint green: green
+  rose gold: pink gold
+
+accessory_markers:
+  - "compatible with"
+  - "silicone case"
+  - "shockproof cover"
+  - "screen protector"
+  - "tempered glass"
+  - "back cover"
+  - "case"
+  - "cover"
+
+renewed_markers:
+  - "certified renewed"
+  - "renewed"
+  - "refurbished"
+
+# Minimum plausible prices (INR) by keyword/product type for quality flagging
+category_min_prices:
+  led tv: 8000
+  smartphone: 5000
